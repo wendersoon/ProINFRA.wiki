@@ -31,9 +31,3 @@ Os integrantes deste projeto são:
   > Responsável por toda a documentação do projeto
 
 ---
-
-<div align="center">
-
-[**Acesse a Wiki com a documentação completa**](https://github.com/wendersoon/ProINFRA/wiki)
-
-</div>
