@@ -10,23 +10,23 @@ Os integrantes deste projeto são:
 
   > Responsável por procurar os modelos exatos de equipamentos de rede que serão utilizados no projeto, como por exemplo os switches, armarios, cabos etc.
 
-- [Elvis Rodrigues Almeida:](https://github.com/Elvis-Almeida): Distribuição do cabeamento de rede;
+- [Elvis Rodrigues Almeida:](https://github.com/Elvis-Almeida) Distribuição do cabeamento de rede;
 
   > Responsável por definir por onde e como serão utilizados os cabos de rede, definindo por exemplo em quais pontos será utilizado fibra ou cabo metálico.
 
-- [Jônatas Mota Da Silva Junior:](https://github.com/jonatasmota404): Desenhar e legendar plata baixa;
+- [Jônatas Mota Da Silva Junior:](https://github.com/jonatasmota404) Desenhar e legendar plata baixa;
 
   > Responsável pelo desenho completo da planta baixa do projeto quanto as suas legendas
 
-- [Lucio Gomes Pinto:](https://github.com/Luciogp): Analista de mercado;
+- [Lucio Gomes Pinto:](https://github.com/Luciogp) Analista de mercado;
 
   > Responsável por catalogar e analzar os preços, lojas e links nos quais poderão ser comprados os equipamentos de todo o projeto.
 
-- [Vinicius França:](https://github.com/vinicius4006): Distribuição dos equipamentos de rede;
+- [Vinicius França:](https://github.com/vinicius4006) Distribuição dos equipamentos de rede;
 
   > Responsável por definir onde e como serão utilizados equipamentos de redes como armarios, switches, roteadores etc e gerir o projeto em geral.
 
-- [Wenderson Melo:](https://github.com/wendersoon): Documentação de todas as etapas do projeto.
+- [Wenderson Melo:](https://github.com/wendersoon) Documentação de todas as etapas do projeto.
 
   > Responsável por toda a documentação do projeto
 
