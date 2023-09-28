@@ -1,19 +1,24 @@
-![7a49f815262d7cbd313c80936d0a02ba](https://github.com/wendersoon/StarkNET/assets/104470835/bf8e2876-2224-4d2a-9e66-33e606d63145)
+# ProINFRA - Projeto de Infraestrutura de Redes de Computadores
+
+Esse projeto é uma contribuição dos alunos do 8º período de Ciência da Computação para a **reestruturação arquitetônica da infraestrutura de cabeamentos de redes de computadores** do Instituto Federal de Educação, Ciência e Tecnologia do Maranhão - Campus Imperatriz (IFMA) sob orientação do professor [Paulo Henrique Sousa Barbosa](https://github.com/agenteph) na disciplina de Telecomunicações.
 
 
+Os integrantes deste projeto são:
 
-# StarkNET
 
-**EM CONSTRUÇÃO!**
+* [Benjamim Borges](https://github.com/BenjamimBorges) : Seleção de equipamentos e cabos que serão utilizados (incluindo calhas, encanamentos etc.);
 
-Esse projeto é uma contribuição dos alunos do 8º período de Ciência da Computação para uma restruturação arquitetônica de redes computadores para o IFMA sob orientação do professor [Paulo Henrique Sousa Barbosa](https://github.com/agenteph).
 
-Os integrantes são:
+* [Elvis Rodrigues Almeida](https://github.com/Elvis-Almeida) : Distribuição do cabeamento;
 
-Benjamin Borges
-Elvis Rodrigues
-Jônatas Mota
-Lucio Gomes
-Vinicius França
-Wenderson
 
+* [Jônatas Mota Da Silva Junior](https://github.com/jonatasmota404) : Esquematizar de maneira cuidadosa os equipamentos e cabeamento na planta do IFMA;
+
+
+* [Lucio Gomes Pinto](https://github.com/Luciogp) : Analista de mercado;
+
+
+* [Vinicius França](https://github.com/vinicius4006) : Distribuição dos equipamentos;
+
+
+* [Wenderson Melo](https://github.com/wendersoon) : Documentação de todas as etapas do projeto.
