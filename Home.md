@@ -29,7 +29,7 @@ O projeto será dividido nas seguintes etapas:
 3. Elaboração da planta baixa detalhada.
 4. Análise de mercado para aquisição de equipamentos.
 5. Definição da distribuição de cabeamento e equipamentos.
-6 .Documentação completa de todas as etapas no Git Wiki.
+6. Documentação completa de todas as etapas no Git Wiki.
 
 ## Resultados Esperados
 Espera-se alcançar uma infraestrutura de redes renovada, solucionando os problemas identificados e proporcionando um ambiente mais eficiente e moderno para o IFMA.
