@@ -24,9 +24,9 @@ Atualmente, a infraestrutura de redes do IFMA apresenta desafios significativos 
 
 O projeto será dividido nas seguintes etapas:
 
-1.  Levantamento das necessidades atuais e identificação de problemas.
-2. Pesquisa e seleção de equipamentos de rede.
-3. Elaboração da planta baixa detalhada.
+1. Levantamento das necessidades atuais e identificação de problemas.
+2. Elaboração da planta baixa detalhada.
+3. Pesquisa e seleção de equipamentos de rede.
 4. Análise de mercado para aquisição de equipamentos.
 5. Definição da distribuição de cabeamento e equipamentos.
 6. Documentação completa de todas as etapas no Git Wiki.
