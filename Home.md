@@ -8,7 +8,7 @@ Este projeto é uma iniciativa dos alunos do 8º período de Ciência da Computa
 Atualmente, a infraestrutura de redes do IFMA apresenta desafios significativos que afetam diretamente a qualidade dos serviços oferecidos. Problemas como distribuição inadequada de blocos, salas e laboratórios, quantidade insuficiente de acessos, e serviços lentos comprometem a experiência dos usuários. O projeto ProINFRA busca não apenas corrigir essas falhas, mas também estabelecer uma base sólida para um ambiente tecnológico moderno e eficiente.
 
 ## Objetivos
-* Reestruturação da Rede:Desenvolver um projeto que leve em consideração disponibilidade, confiabilidade, segurança e integridade, promovendo uma infraestrutura de redes mais eficiente.
+* Reestruturação da Rede: Desenvolver um projeto que leve em consideração disponibilidade, confiabilidade, segurança e integridade, promovendo uma infraestrutura de redes mais eficiente.
 
 ### Objetivos Adicionais
 
