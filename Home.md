@@ -10,8 +10,6 @@ Atualmente, a infraestrutura de redes do IFMA apresenta desafios significativos 
 ## Objetivos
 * Reestruturação da Rede:Desenvolver um projeto que leve em consideração disponibilidade, confiabilidade, segurança e integridade, promovendo uma infraestrutura de redes mais eficiente.
 
-* Catalogação de Equipamentos: Listar todos os equipamentos necessários para a nova infraestrutura, incluindo seus preços e quantidades estimadas.
-
 ### Objetivos Adicionais
 
 * Integração de Tecnologias Emergentes: Além da correção das falhas existentes, o projeto buscará integrar tecnologias emergentes, como Internet das Coisas (IoT), para aprimorar as funcionalidades e a conectividade.
@@ -27,9 +25,7 @@ O projeto será dividido nas seguintes etapas:
 1. Levantamento das necessidades atuais e identificação de problemas.
 2. Elaboração da planta baixa detalhada.
 3. Definição da distribuição de cabeamento e equipamentos.
-4. Pesquisa e seleção de equipamentos de rede.
-5. Análise de mercado para aquisição de equipamentos.
-6. Documentação completa de todas as etapas no Git Wiki.
+4. Documentação completa de todas as etapas no Git Wiki.
 
 ## Resultados Esperados
 Espera-se alcançar uma infraestrutura de redes renovada, solucionando os problemas identificados e proporcionando um ambiente mais eficiente e moderno para o IFMA.
@@ -37,7 +33,7 @@ Espera-se alcançar uma infraestrutura de redes renovada, solucionando os proble
 ## Integrantes do Projeto
 
 * [**Benjamim Borges**](https://github.com/BenjamimBorges): **Seleção de Equipamentos e Cabos**
- > Responsável por pesquisar e selecionar os modelos exatos de equipamentos de rede, como switches, armários, cabos, entre outros.
+ > Encarregado de definir a distribuição do cabeamento de rede, escolhendo entre fibra óptica e cabo metálico, além de determinar os pontos de instalação.
 
 * [**Elvis Rodrigues Almeida**](https://github.com/Elvis-Almeida): **Distribuição do Cabeamento de Rede**
 > Encarregado de definir a distribuição do cabeamento de rede, escolhendo entre fibra óptica e cabo metálico, além de determinar os pontos de instalação.
@@ -46,7 +42,7 @@ Espera-se alcançar uma infraestrutura de redes renovada, solucionando os proble
 > Responsável pelo desenho detalhado da planta baixa do projeto, incluindo todas as legendas necessárias para sua compreensão.
 
 * [**Lucio Gomes Pinto**](https://github.com/Luciogp): **Analista de Mercado**
-> Encarregado de catalogar e analisar preços, lojas e links para a aquisição dos equipamentos necessários para o projeto.
+Responsável por definir a localização e a disposição dos equipamentos de rede, como armários, switches e roteadores.
 
 * [**Vinicius França**](https://github.com/vinicius4006): **Distribuição dos Equipamentos de Rede**
 > Responsável por definir a localização e a disposição dos equipamentos de rede, como armários, switches, roteadores, e gerenciar o projeto como um todo.
