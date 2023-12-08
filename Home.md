@@ -42,7 +42,7 @@ Espera-se alcançar uma infraestrutura de redes renovada, solucionando os proble
 > Responsável pelo desenho detalhado da planta baixa do projeto, incluindo todas as legendas necessárias para sua compreensão.
 
 * [**Lucio Gomes Pinto**](https://github.com/Luciogp): **Analista de Mercado**
-Responsável por definir a localização e a disposição dos equipamentos de rede, como armários, switches e roteadores.
+> Responsável por definir a localização e a disposição dos equipamentos de rede, como armários, switches e roteadores.
 
 * [**Vinicius França**](https://github.com/vinicius4006): **Distribuição dos Equipamentos de Rede**
 > Responsável por definir a localização e a disposição dos equipamentos de rede, como armários, switches, roteadores, e gerenciar o projeto como um todo.
